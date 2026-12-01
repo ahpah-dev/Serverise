@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/benchmarklabview.tsx","./src/components/charts.tsx","./src/components/evalexportview.tsx","./src/components/modelsvramview.tsx","./src/components/overviewview.tsx","./src/components/sqlstudioview.tsx","./src/components/trainingstudioview.tsx"],"version":"5.9.3"}
